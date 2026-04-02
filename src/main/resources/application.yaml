@@ -1,0 +1,19 @@
+server:
+  port: 8083
+spring:
+  application:
+    name: rabbit-mq-demo
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+rabbitmq:
+  queue:
+    name: javaguides
+  exchange:
+    name: javaguides_exchange
+  routing:
+    key: javaguides_routing_key
